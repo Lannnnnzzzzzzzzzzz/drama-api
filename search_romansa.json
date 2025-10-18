@@ -1,0 +1,479 @@
+[
+  {
+    "id": 2,
+    "name": "Gaung Dendam",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b099d95abf823d5a42ba_2_55.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO",
+      "Misteri"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Agenda Rahasia",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b0c6d95abf823d5a42c4_3_47.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Paksa",
+      "Hubungan Keluarga",
+      "Balas Dendam",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Aku Terpikat Bos – Bagian I",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b129d95abf823d5a42e4_5_146.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga",
+      "Fantasi",
+      "CEO"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pengawal Pribadiku yang Tampan",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b1c2d95abf823d5a4307_9_62.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Saudaraku Mencuri Kekasihku",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b1e7d95abf823d5a430c_10_54.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga",
+      "Balas Dendam",
+      "Identitas Rahasia",
+      "CEO"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Balas Dendam pada Tunangan Selingkuh",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b24ed95abf823d5a432d_12_206.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Pengantin Kabur",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b29ed95abf823d5a433e_14_48.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Pewaris Miliuner Dungu Jatuh Cinta – Bagian I",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b370d95abf823d5a4361_20_63.jpeg",
+    "genres": [
+      "Misteri",
+      "Romansa Miliuner",
+      "Kawin Paksa",
+      "Hubungan Keluarga",
+      "Kawin Kontrak"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Keluarga Blackthorne",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b3a6d95abf823d5a4370_21_83.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Fantasi",
+      "Kawin Kontrak",
+      "CEO"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Sopir Pribadi",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b3cdd95abf823d5a4379_22_45.jpeg",
+    "genres": [
+      "Romansa Miliuner"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Perangkap Simpanan",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b3fbd95abf823d5a4383_23_44.jpeg",
+    "genres": [
+      "Identitas Rahasia",
+      "Thriller",
+      "Romansa Miliuner",
+      "Hubungan Keluarga"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Hari Kami Menikah",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b450d95abf823d5a4393_25_134.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Kontrak Pernikahan",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b47cd95abf823d5a439e_26_397.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Kontrak"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Sumpah Sang Miliuner",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b4d2d95abf823d5a43b1_28_409.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Kontrak",
+      "Balas Dendam",
+      "CEO"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Romansa Maut",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b4fdd95abf823d5a43ba_29_331.jpeg",
+    "genres": [
+      "Misteri",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Aku Curiga Istriku Ingin Membunuhku",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b529d95abf823d5a43c3_30_322.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia",
+      "CEO"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Terjerat dalam Hasrat",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b551d95abf823d5a43cd_31_359.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Dengan Satu Syarat",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b57ad95abf823d5a43d7_32_346.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga",
+      "Misteri"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Cinta Segitiga Putri Sang Miliuner",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b5a3d95abf823d5a43e3_33_300.jpeg",
+    "genres": [
+      "Romansa Miliuner"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Wanita Simpanan yang Kabur",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b5cdd95abf823d5a43ec_34_385.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Mahkota",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b602d95abf823d5a43fe_35_136.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia",
+      "Kawin Kontrak"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Sang Pengawal",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b62dd95abf823d5a4407_36_135.jpeg",
+    "genres": [
+      "Balas Dendam",
+      "Romansa Miliuner"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Aku Terpikat Bosku – Bagian II",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b657d95abf823d5a4411_37_113.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Pewaris Miliuner Dungu Jatuh Cinta – Bagian II",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b677d95abf823d5a4416_38_114.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "CEO",
+      "Hubungan Keluarga",
+      "Misteri"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Hubungan Semalam",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b6b5d95abf823d5a4425_39_118.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Cinta yang Tak Terlupakan",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b72cd95abf823d5a443e_42_129.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia",
+      "Misteri"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Menikahi Pengantin yang Salah",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b75ad95abf823d5a4448_43_130.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "CEO",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Menikah dengan Orang Asing",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b781d95abf823d5a444e_44_126.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Takdir Menyatukan Kita",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b7d5d95abf823d5a4462_46_128.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Kontrak"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Hati yang Risau",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b804d95abf823d5a446c_47_119.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia",
+      "CEO"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Permainan Warisan",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b82dd95abf823d5a4476_48_125.jpeg",
+    "genres": [
+      "Romansa Miliuner"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Cinta Lama Sang Miliuner",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b858d95abf823d5a4480_49_124.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "CEO"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Menikahi Mantan Kakakku",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b880d95abf823d5a448a_50_123.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Kamuflase",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b8a2d95abf823d5a448f_51_413.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Kontrak",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Cinta, Dusta, dan Garis Keturunan",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b8c8d95abf823d5a4499_52_417.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Kontrak",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Rahasia Keluarga Pendleton",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b918d95abf823d5a44b2_54_433.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Identitas Rahasia"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Hati yang Menyamar",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b940d95abf823d5a44bd_55_446.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Mafia",
+      "Identitas Rahasia",
+      "Balas Dendam"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Divas vs Billionaire Enemy: Seduction Game",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b962d95abf823d5a44c6_56_514.jpeg",
+    "genres": [
+      "Balas Dendam",
+      "Identitas Rahasia",
+      "Thriller",
+      "Romansa Miliuner"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Balikan Cinta dengan Mantan Suami",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b9b5d95abf823d5a44df_58_538.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "CEO",
+      "Kawin Paksa",
+      "Balas Dendam"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Aku Curiga Istriku Ingin Membunuhku Musim 2",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b9d4d95abf823d5a44e3_59_540.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Hubungan Keluarga",
+      "Balas Dendam",
+      "Identitas Rahasia",
+      "CEO"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Kenapa Aku Melakukannya",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3b9f7d95abf823d5a44ed_60_541.jpeg",
+    "genres": [
+      "Mafia",
+      "Romansa Miliuner",
+      "Kawin Paksa",
+      "Balas Dendam",
+      "Identitas Rahasia",
+      "CEO"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Tolong! Aku Jatuh Cinta dengan CEO-ku yang Kasar",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3ba1dd95abf823d5a44f7_61_543.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Suami Sempurna",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3ba43d95abf823d5a4502_62_620.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Paksa",
+      "Hubungan Keluarga",
+      "Identitas Rahasia",
+      "Balas Dendam"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Dua Dunia Terpisah",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3ba6cd95abf823d5a4512_63_686.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Kawin Kontrak",
+      "Identitas Rahasia",
+      "Kawin Paksa"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Satu Malam, Selamanya",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3ba91d95abf823d5a451b_64_609.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "Kawin Kontrak",
+      "CEO"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Pengkhianatan Sang Miliarder",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3bb2ed95abf823d5a4544_68_700.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "CEO",
+      "Balas Dendam",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Pernikahan Percobaan dengan Miliarder",
+    "poster": "https://cdn.dramadash.app/v1/file/vlfiles/68d3bb77d95abf823d5a4558_70_545.jpeg",
+    "genres": [
+      "Romansa Miliuner",
+      "Balas Dendam",
+      "CEO"
+    ]
+  }
+]
